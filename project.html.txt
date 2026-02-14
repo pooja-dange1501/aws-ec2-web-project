@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Hello, This is My AWS EC2 Project</h1>
+<p>This is my first small project for practice</p>
+<p>Deployed by me</p>
+</body>
+</html>
